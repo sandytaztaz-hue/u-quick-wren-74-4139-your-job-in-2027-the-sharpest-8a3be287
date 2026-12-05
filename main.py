@@ -9,6 +9,9 @@ and bills the client less than the agent ever cost.
 
 import os
 
+# Construction: three beats, one escalation — the reviewer learned from my
+# own pull requests so it knows every shortcut, it then judges its teacher
+# by the teacher's own standards, and by 2027 the replacement is cheaper too.
 LINE = "By 2027, the model I trained on my own pull requests will review my code, reject it as sloppy, and bill the client less than I ever cost."
 
 MAX_CHARS = 140  # gate: /output/entry.txt is UTF-8 text of 1 to 140 chars
